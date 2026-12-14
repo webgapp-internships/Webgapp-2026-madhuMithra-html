@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+
+    <!-- Bootstrap 4 CSS -->
+    <link rel="stylesheet"
+    href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <h2>Student Details</h2>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Name</th>
+                <th>Department</th>
+            </tr>
+        </thead>
+
+        <tbody id="tableData">
+        </tbody>
+    </table>
+
+    <!-- Bootstrap 4 Pagination -->
+    <nav aria-label="Page navigation example">
+        <ul class="pagination">
+
+            <li class="page-item">
+                <a class="page-link" href="#" onclick="previousPage()">Previous</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#" onclick="showPage(1)">1</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#" onclick="showPage(2)">2</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#" onclick="showPage(3)">3</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#" onclick="nextPage()">Next</a>
+            </li>
+
+        </ul>
+    </nav>
+
+</div>
+
+<script>
+
+const data = [
+    [101, "Arun", "Computer Science"],
+    [102, "Priya", "Information Technology"],
+    [103, "Kumar", "Mechanical"],
+    [104, "Divya", "Computer Science"],
+    [105, "Ravi", "Electronics"],
+    [106, "Sneha", "Information Technology"]
+];
+
+let currentPage = 1;
+let rowsPerPage = 2;
+
+function showPage(page) {
+
+    currentPage = page;
+
+    let start = (page - 1) * rowsPerPage;
+    let end = start + rowsPerPage;
+
+    let rows = data.slice(start, end);
+
+    let output = "";
+
+    rows.forEach(row => {
+        output += "<tr>";
+
+        row.forEach(value => {
+            output += "<td>" + value + "</td>";
+        });
+
+        output += "</tr>";
+    });
+
+    document.getElementById("tableData").innerHTML = output;
+
+    let buttons = document.querySelectorAll(".page-item");
+
+    buttons.forEach(btn => btn.classList.remove("active"));
+
+    buttons[page].classList.add("active");
+}
+
+function previousPage() {
+    if (currentPage > 1) {
+        showPage(currentPage - 1);
+    }
+}
+
+function nextPage() {
+    if (currentPage < 3) {
+        showPage(currentPage + 1);
+    }
+}
+
+showPage(1);
+
+</script>
+
+</body>
+</html>
