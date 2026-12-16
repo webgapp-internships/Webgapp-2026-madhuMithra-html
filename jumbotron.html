@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival Sale</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+</head>
+<body>
+
+    <div class="container mt-5">
+        <div class="jumbotron">
+            <h1 class="display-4">Mega Festival Sale!</h1>
+            <p class="lead">
+                Get up to 50% OFF on Electronics, Fashion and Home Appliances.
+            </p>
+            <hr class="my-4">
+            <p>
+                Limited-time offer! Shop your favourite products
+                at amazing prices.
+            </p>
+            <a class="btn btn-primary btn-lg" href="#" role="button">
+                Shop Now
+            </a>
+        </div>
+    </div>
+
+
+    <div class="container mt-5">
+
+    <h2>Shop by Categories</h2>
+    <p>Select your favourite product category:</p>
+
+    <ul class="list-group">
+        <li class="list-group-item">📱 Mobiles & Accessories</li>
+        <li class="list-group-item">💻 Laptops & Computers</li>
+        <li class="list-group-item">👕 Clothing & Fashion</li>
+        <li class="list-group-item">⌚ Watches</li>
+        <li class="list-group-item">🏠 Home Appliances</li>
+    </ul>
+
+    <div class="container mt-5">
+
+    <h2>Product Information</h2>
+    <p>Click the buttons below to view product details.</p>
+
+    <p>
+        <button class="btn btn-primary" type="button"
+        data-toggle="collapse" data-target="#product1">
+            Mobile Details
+        </button>
+
+        <button class="btn btn-success" type="button"
+        data-toggle="collapse" data-target="#product2">
+            Laptop Details
+        </button>
+
+        <button class="btn btn-warning" type="button"
+        data-toggle="collapse" data-target=".multi-collapse">
+            View Both Products
+        </button>
+    </p>
+
+    <div class="row">
+
+        <div class="col-md-6">
+            <div class="collapse multi-collapse" id="product1">
+                <div class="card card-body">
+                    <h4>Smartphone</h4>
+                    <p>Brand: Samsung</p>
+                    <p>RAM: 8GB</p>
+                    <p>Storage: 128GB</p>
+                    <p>Price: ₹20,000</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="collapse multi-collapse" id="product2">
+                <div class="card card-body">
+                    <h4>Laptop</h4>
+                    <p>Brand: HP</p>
+                    <p>RAM: 16GB</p>
+                    <p>Storage: 512GB SSD</p>
+                    <p>Price: ₹55,000</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="container mt-5">
+
+    <p>Select a product category:</p>
+
+    <div class="dropdown">
+
+        <button class="btn btn-primary dropdown-toggle"
+        type="button" id="dropdownMenuButton"
+        data-toggle="dropdown" aria-haspopup="true"
+        aria-expanded="false">
+
+            Select Category
+
+        </button>
+
+        <div class="dropdown-menu"
+        aria-labelledby="dropdownMenuButton">
+
+            <a class="dropdown-item" href="#">Mobiles</a>
+            <a class="dropdown-item" href="#">Laptops</a>
+            <a class="dropdown-item" href="#">Clothing</a>
+            <a class="dropdown-item" href="#">Watches</a>
+            <a class="dropdown-item" href="#">Home Appliances</a>
+
+        </div>
+
+    </div>
+
+    <div class="container mt-5">
+
+    <p>Click below to confirm your order.</p>
+
+    <button type="button" class="btn btn-success"
+    data-toggle="modal" data-target="#orderModal">
+
+        Place Order
+
+    </button>
+
+    <!-- Modal -->
+    <div class="modal fade" id="orderModal" tabindex="-1"
+    role="dialog" aria-labelledby="orderModalTitle"
+    aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered"
+        role="document">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="orderModalTitle">
+                        Order Confirmation
+                    </h5>
+
+                    <button type="button" class="close"
+                    data-dismiss="modal" aria-label="Close">
+
+                        <span aria-hidden="true">&times;</span>
+
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <h4>Thank You! 🎉</h4>
+                    <p>Your order has been placed successfully.</p>
+                    <p>Product: Samsung Smartphone</p>
+                    <p>Price: ₹20,000</p>
+                    <p>Expected Delivery: 3-5 Days</p>
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                    class="btn btn-secondary"
+                    data-dismiss="modal">
+
+                        Close
+
+                    </button>
+
+                    <button type="button" class="btn btn-primary">
+                        Track Order
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+
+    <h2>Order Delivery Status</h2>
+    <p>Track your order progress:</p>
+
+    <h6>Order Placed - 10%</h6>
+    <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped bg-info"
+        role="progressbar" style="width: 10%"
+        aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">
+            10%
+        </div>
+    </div>
+
+    <h6>Order Confirmed - 25%</h6>
+    <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped bg-success"
+        role="progressbar" style="width: 25%"
+        aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+            25%
+        </div>
+    </div>
+
+    <h6>Order Packed - 50%</h6>
+    <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped bg-info"
+        role="progressbar" style="width: 50%"
+        aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+            50%
+        </div>
+    </div>
+
+    <h6>Out for Delivery - 75%</h6>
+    <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped bg-warning"
+        role="progressbar" style="width: 75%"
+        aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+            75%
+        </div>
+    </div>
+
+    <h6>Order Delivered - 100%</h6>
+    <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped bg-danger"
+        role="progressbar" style="width: 100%"
+        aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+            100%
+        </div>
+    </div>
+
+</div>
+
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+</body>
+</html>
