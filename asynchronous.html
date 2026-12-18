@@ -1,0 +1,20 @@
+<!-- Asynchronous: Some operations can continue in the background while JavaScript executes other code. -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <script>
+        console.log("Step 3");
+    setTimeout(()=>
+{
+console.log("Step 1");
+},2000);
+console.log("Step 2");
+
+    </script>
+ </body>
+ </html>

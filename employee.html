@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Details</title>
+</head>
+<body>
+    <script>
+        const employees = [{name:"Arun", salary:20000}, {name:"Kumar", salary:30000}, {name:"Ravi", salary:40000}, {name:"Madhu", salary:25000}];
+        const names = employees.map(emp=>emp.name);
+        console.log("Employee Names:", names);
+        const salaryfilter = employees.filter(emp=>emp.salary > 25000);
+        console.log("Salary Filter:", salaryfilter);
+        const total = employees.reduce((sum, emp)=>sum+emp.salary, 0);
+        console.log("Total Salary:", total);
+        const newemployee = {...employees[0], salary:50000};
+        console.log("New Employee:", newemployee);
+        const {name, salary} = employees[0];
+        console.log("Name:", name);
+        console.log("Salary:", salary); 
+    </script>
+</body>
+</html>

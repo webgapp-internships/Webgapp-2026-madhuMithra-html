@@ -1,0 +1,131 @@
+/* General Styling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+
+/* Navbar */
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    margin-left: 15px;
+    font-size: 16px;
+}
+
+
+/* Home Section */
+
+.hero-section {
+    background: linear-gradient(135deg, #343a40, #6c757d);
+    color: white;
+    padding: 120px 20px;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero-section p {
+    font-size: 19px;
+}
+
+
+/* Section Titles */
+
+.section-title {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #343a40;
+}
+
+
+/* Food Cards */
+
+.card {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.price {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+
+/* Buttons */
+
+.btn-warning {
+    font-weight: bold;
+}
+
+
+/* About Section */
+
+#about {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+
+/* Contact Section */
+
+#contact {
+    padding-top: 30px;
+}
+
+
+/* Footer */
+
+.footer-section {
+    background-color: #212529;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-section hr {
+    background-color: #777;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 80px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .hero-section p {
+        font-size: 16px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+    }
+
+}
